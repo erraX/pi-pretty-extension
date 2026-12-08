@@ -1,7 +1,7 @@
 {
   "name": "pi-pretty-extension",
   "version": "0.1.0",
-  "description": "Compact, Claude Code-style rows for pi's built-in tool calls, with rule-based summaries of bash and codemode",
+  "description": "Tool cards for pi: one hairline-bounded card per model request, icon/name/summary rows with diff counts and durations, expandable detail",
   "type": "module",
   "license": "MIT",
   "repository": {
@@ -16,12 +16,11 @@
     "renderer"
   ],
   "scripts": {
-    "test": "node --test 'extensions/**/*.test.ts'",
-    "corpus": "node scripts/bash-summary-corpus.ts"
+    "test": "node --test '*.test.ts'"
   },
   "pi": {
     "extensions": [
-      "./extensions/claude-style-tools/index.ts"
+      "./index.ts"
     ]
   },
   "peerDependencies": {
